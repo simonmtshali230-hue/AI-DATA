@@ -239,13 +239,6 @@ with st.sidebar:
 # ============================================================
 # SECTION 1 — FIXTURES
 # ============================================================
-                with st.form("bet_slip_form"):
-                    submit_odds = st.form_submit_button("📝 Build betting slip", type="primary")
-                    
-                if submit_odds:
-                    slip = []
-                    for r in bet_zone:
-
 col_input, col_help = st.columns([2, 1], gap="large")
 with col_input:
     fixtures_text = st.text_area(
